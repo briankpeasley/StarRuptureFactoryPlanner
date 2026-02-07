@@ -1,0 +1,230 @@
+{
+    "recipes": [
+        {
+            "Item": "WolframOre",
+            "Input": [
+            ],
+            "Factory": "Drill",
+            "Output": 2,
+            "Clock": 2
+        },
+        {
+            "Item": "TitaniumOre",
+            "Input": [
+            ],
+            "Factory": "Drill",
+            "Output": 2,
+            "Clock": 2
+        },
+        {
+            "Item": "WolframBar",
+            "Input": [
+                {
+                    "Item": "WolframOre",
+                    "Count": 2
+                }
+            ],
+            "Factory": "Smelter",
+            "Output": 2,
+            "Clock": 2
+        },
+        {
+            "Item": "TitaniumBar",
+            "Input": [
+                {
+                    "Item": "TitaniumOre",
+                    "Count": 2
+                }
+            ],
+            "Factory": "Smelter",
+            "Output": 2,
+            "Clock": 2
+        },
+
+
+
+
+
+
+
+
+        {
+            "Item": "WolframPowder",
+            "Input": [
+                {
+                    "Item": "WolframBar",
+                    "Count": 1
+                }
+            ],
+            "Factory": "Furnace",
+            "Output": 3,
+            "Clock": 2
+        },
+        {
+            "Item": "CalciumPowder",
+            "Input": [
+                {
+                    "Item": "CalciumBlock",
+                    "Count": 1
+                }
+            ],
+            "Factory": "Furnace",
+            "Output": 3,
+            "Clock": 3
+        },
+        {
+            "Item": "TitaniumHousing",
+            "Input": [
+                {
+                    "Item": "TitaniumBeam",
+                    "Count": 1
+                },
+                {
+                    "Item": "TitaniumSheet",
+                    "Count": 2
+                }
+            ],
+            "Factory": "Furnace",
+            "Output": 1,
+            "Clock": 2
+        },
+
+
+
+
+
+
+        {
+            "Item": "TitaniumRod",
+            "Input": [
+                {
+                    "Item": "TitaniumBar",
+                    "Count": 1
+                }
+            ],
+            "Factory": "Fabricator",
+            "Output": 1,
+            "Clock": 2
+        },
+        {
+            "Item": "Rotor",
+            "Input": [
+                {
+                    "Item": "TitaniumRod",
+                    "Count": 2
+                },
+                {
+                    "Item": "WolframWire",
+                    "Count": 2
+                }
+            ],
+            "Factory": "Fabricator",
+            "Output": 1,
+            "Clock": 6
+        },
+        {
+            "Item": "WolframWire",
+            "Input": [
+                {
+                    "Item": "WolframBar",
+                    "Count": 1
+                }
+            ],
+            "Factory": "Fabricator",
+            "Output": 2,
+            "Clock": 4
+        },
+        {
+            "Item": "CalciteSheet",
+            "Input": [
+                {
+                    "Item": "CalciumBlock",
+                    "Count": 1
+                }
+            ],
+            "Factory": "Fabricator",
+            "Output": 2,
+            "Clock": 2
+        },
+        {
+            "Item": "TitaniumBeam",
+            "Input": [
+                {
+                    "Item": "TitaniumBar",
+                    "Count": 1
+                }
+            ],
+            "Factory": "Fabricator",
+            "Output": 1,
+            "Clock": 3
+        },
+        {
+            "Item": "TitaniumSheet",
+            "Input": [
+                {
+                    "Item": "TitaniumBar",
+                    "Count": 1
+                }
+            ],
+            "Factory": "Fabricator",
+            "Output": 2,
+            "Clock": 2
+        },
+        {
+            "Item": "WolframPlate",
+            "Input": [
+                {
+                    "Item": "WolframBar",
+                    "Count": 1
+                }
+            ],
+            "Factory": "Fabricator",
+            "Output": 1,
+            "Clock": 1
+        },
+        {
+            "Item": "TitaniumBeam",
+            "Input": [
+                {
+                    "Item": "TitaniumBar",
+                    "Count": 1
+                }
+            ],
+            "Factory": "Fabricator",
+            "Output": 1,
+            "Clock": 3
+        },
+        {
+            "Item": "Tube",
+            "Input": [
+                {
+                    "Item": "TitaniumRod",
+                    "Count": 1
+                },
+                {
+                    "Item": "TitaniumSheet",
+                    "Count": 1
+                }
+            ],
+            "Factory": "Fabricator",
+            "Output": 2,
+            "Clock": 2
+        },
+        {
+            "Item": "Stabilizer",
+            "Input": [
+                {
+                    "Item": "Rotor",
+                    "Count": 1
+                },
+                {
+                    "Item": "TitaniumRod",
+                    "Count": 2
+                }
+            ],
+            "Factory": "Fabricator",
+            "Output": 1,
+            "Clock": 6
+        }
+    ]
+}
